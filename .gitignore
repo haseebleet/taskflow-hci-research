@@ -4,3 +4,4 @@ dist/
 server/.pglite-data/
 *.log
 .DS_Store
+*.docx
